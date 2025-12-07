@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+dist/
+build/
+*.spec
+castillo_db.json
+.DS_Store
